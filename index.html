@@ -344,6 +344,22 @@
   }
 }
 </style>
+<style id="cw-testimonial-style">
+.cw-testimonials{background:#f4f0e7;padding:clamp(56px,7vw,96px) 0;color:#293735}
+.cw-testimonials h2{text-align:center;font-family:'EB Garamond',serif;font-size:clamp(36px,4vw,56px);font-weight:500;margin:0 0 34px}
+.cw-testimonials h2 em{color:#65785c;font-weight:500}
+.cw-testimonials .cw-t-wrap{position:relative;padding:0 46px}
+.cw-testimonials .cw-t-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:8px 0 16px;overscroll-behavior-inline:contain}
+.cw-testimonials .cw-t-card{box-sizing:border-box;scroll-snap-align:start;background:#fffdf8;border:1px solid #c8cdbd;border-radius:18px;padding:26px 24px;min-height:240px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 4px 12px #29373509;margin:0}
+.cw-testimonials .cw-t-mark{font:54px/0.8 'EB Garamond',serif;color:#75866c}
+.cw-testimonials blockquote{font-size:16px;line-height:1.65;margin:16px 0 22px}
+.cw-testimonials figcaption{margin-top:auto;font-size:13px;font-weight:600;color:#53634d}
+.cw-testimonials .cw-t-arrow{position:absolute;top:50%;transform:translateY(-50%);border:1px solid #65785c;background:#fffdf8;color:#40543b;border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:22px;display:grid;place-items:center;padding:0}
+.cw-testimonials .cw-t-prev{left:0}.cw-testimonials .cw-t-next{right:0}
+.cw-testimonials .cw-t-arrow:focus-visible,.cw-testimonials .cw-t-track:focus-visible{outline:2px solid #40543b;outline-offset:3px}
+@media(max-width:1050px){.cw-testimonials .cw-t-track{grid-auto-columns:calc((100% - 20px)/2)}}
+@media(max-width:650px){.cw-testimonials .cw-t-track{grid-auto-columns:100%}.cw-testimonials .cw-t-wrap{padding:0 34px}.cw-testimonials .cw-t-arrow{width:30px;height:30px}.cw-testimonials .cw-t-card{padding:24px 16px}}
+</style>
 </head>
   <body class="home-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -491,7 +507,32 @@
 
 
 
-      <section class="section section-alt home-faq" aria-labelledby="faq-title">
+      <section class="section cw-testimonials" aria-labelledby="cw-testimonial-title">
+<div class="container">
+<h2 id="cw-testimonial-title">What our <em>clients</em> say about Clarvia</h2>
+<div class="cw-t-wrap">
+<button class="cw-t-arrow cw-t-prev" type="button" aria-label="Previous testimonials">‹</button>
+<div class="cw-t-track" tabindex="0" aria-label="Client testimonials">
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I felt heard, respected and supported. The services helped me build confidence and feel more in control of my life.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>A compassionate and understanding counsellor who made me feel comfortable and valued.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I was supported without judgement and encouraged to recognise my strengths and abilities.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>A warm, caring and supportive counsellor who genuinely listens and understands.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>The sessions helped me work through difficult emotions, build confidence and develop a more positive outlook.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I finally felt comfortable opening up and talking about things I had struggled with for a long time.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I felt supported and never judged. The guidance helped me take positive steps towards changing my life.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>Having someone listen and understand made a huge difference in my recovery journey.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>The support gave me the confidence and motivation to make healthier choices and move forward.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>Professional, compassionate and genuinely caring. I always felt safe, respected and understood.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>A supportive and non-judgemental approach that helped me feel heard and empowered.</blockquote><figcaption>Anonymous client</figcaption></figure>
+<figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I would highly recommend this counsellor to anyone looking for understanding, encouragement and practical support.</blockquote><figcaption>Anonymous client</figcaption></figure>
+</div>
+<button class="cw-t-arrow cw-t-next" type="button" aria-label="Next testimonials">›</button>
+</div></div></section>
+<script>
+(()=>{const root=document.querySelector('.cw-testimonials');const track=root.querySelector('.cw-t-track');const move=dir=>{const step=track.firstElementChild.getBoundingClientRect().width+20;const max=track.scrollWidth-track.clientWidth;let target=track.scrollLeft+dir*step;if(dir>0&&track.scrollLeft>=max-2)target=0;if(dir<0&&track.scrollLeft<=2)target=max;track.scrollTo({left:target,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};root.querySelector('.cw-t-prev').addEventListener('click',()=>move(-1));root.querySelector('.cw-t-next').addEventListener('click',()=>move(1));})();
+</script>
+
+<section class="section section-alt home-faq" aria-labelledby="faq-title">
         <div class="container home-faq-grid">
           <div class="section-heading"><p class="eyebrow">Common questions</p><h2 id="faq-title">Before you reach out.</h2><p>Prefer to ask something privately? <a href="mailto:care@clarviawellness.com.au?subject=Clarvia%20enquiry">Email Clarvia</a>.</p></div>
           <div class="faq">
