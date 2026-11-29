@@ -345,6 +345,10 @@
 }
 </style>
 <style id="cw-testimonial-style">
+.cw-testimonials button.cw-t-arrow{box-sizing:border-box;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;line-height:1;padding:0;gap:0;top:calc(50% - 4px)}
+.cw-testimonials button.cw-t-arrow svg{display:block;flex:none;width:18px;height:18px;margin:0;pointer-events:none}
+@media(max-width:650px){.cw-testimonials button.cw-t-arrow{width:30px;height:30px}.cw-testimonials button.cw-t-arrow svg{width:16px;height:16px}}
+
 .cw-testimonials{background:#f4f0e7;padding:clamp(56px,7vw,96px) 0;color:#293735}
 .cw-testimonials h2{text-align:center;font-family:'EB Garamond',serif;font-size:clamp(36px,4vw,56px);font-weight:500;margin:0 0 34px}
 .cw-testimonials h2 em{color:#65785c;font-weight:500}
@@ -511,7 +515,7 @@
 <div class="container">
 <h2 id="cw-testimonial-title">What our <em>clients</em> say about Clarvia</h2>
 <div class="cw-t-wrap">
-<button class="cw-t-arrow cw-t-prev" type="button" aria-label="Previous testimonials">‹</button>
+<button class="cw-t-arrow cw-t-prev" type="button" aria-label="Previous testimonials"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5 7 12l7 7"/></svg></button>
 <div class="cw-t-track" tabindex="0" aria-label="Client testimonials">
 <figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I felt heard, respected and supported. The services helped me build confidence and feel more in control of my life.</blockquote><span class="cw-t-signoff" aria-hidden="true">——</span></figure>
 <figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>A compassionate and understanding counsellor who made me feel comfortable and valued.</blockquote><span class="cw-t-signoff" aria-hidden="true">——</span></figure>
@@ -526,7 +530,7 @@
 <figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>A supportive and non-judgemental approach that helped me feel heard and empowered.</blockquote><span class="cw-t-signoff" aria-hidden="true">——</span></figure>
 <figure class="cw-t-card"><span class="cw-t-mark" aria-hidden="true">“</span><blockquote>I would highly recommend this counsellor to anyone looking for understanding, encouragement and practical support.</blockquote><span class="cw-t-signoff" aria-hidden="true">——</span></figure>
 </div>
-<button class="cw-t-arrow cw-t-next" type="button" aria-label="Next testimonials">›</button>
+<button class="cw-t-arrow cw-t-next" type="button" aria-label="Next testimonials"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 5 7 7-7 7"/></svg></button>
 </div><p class="cw-t-privacy">In honour of our clients’ privacy and confidentiality, all feedback is shared anonymously.</p></div></section>
 <script>
 (()=>{const root=document.querySelector('.cw-testimonials');const track=root.querySelector('.cw-t-track');const move=dir=>{const step=track.firstElementChild.getBoundingClientRect().width+20;const max=track.scrollWidth-track.clientWidth;let target=track.scrollLeft+dir*step;if(dir>0&&track.scrollLeft>=max-2)target=0;if(dir<0&&track.scrollLeft<=2)target=max;track.scrollTo({left:target,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};root.querySelector('.cw-t-prev').addEventListener('click',()=>move(-1));root.querySelector('.cw-t-next').addEventListener('click',()=>move(1));})();
